@@ -403,6 +403,10 @@ section:last-of-type { border-bottom: none; }
   transition: transform 0.3s ease;
 }
 .project:hover .project-image img { transform: scale(1.03); }
+.project-image-logo img { object-fit: contain; padding: 16px; }
+.project-image-logo .img-theme-light { display: none; }
+[data-theme="light"] .project-image-logo .img-theme-dark { display: none; }
+[data-theme="light"] .project-image-logo .img-theme-light { display: block; }
 .project-placeholder {
   display: flex;
   flex-direction: column;
